@@ -1,0 +1,177 @@
+
+@import "tailwindcss";
+
+/* =========================================
+   ZAHID PORTFOLIO - DESIGN SYSTEM
+========================================= */
+
+:root {
+  --background: #ffffff;
+  --foreground: #142b49;
+
+  --primary: #142b49;
+  --accent: #2876c7;
+
+  --soft-blue: #eff6ff;
+  --ice-blue: #ddebfa;
+
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+
+  --container-width: 1160px;
+  --section-space: 84px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-jakarta), Arial, Helvetica, sans-serif;
+}
+
+/* Base Styles */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-jakarta), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Shared Layout */
+
+.site-container {
+  width: min(100% - 40px, var(--container-width));
+  margin-inline: auto;
+}
+
+.section-space {
+  padding-block: var(--section-space);
+}
+
+/* Only the Hero uses this gradient */
+
+.hero-gradient {
+  background: linear-gradient(
+    120deg,
+    #ffffff 8%,
+    #eff6ff 58%,
+    #ddebfa 100%
+  );
+}
+
+/* Section Typography */
+
+.section-eyebrow {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-heading {
+  color: var(--primary);
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.section-description {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* Accessibility */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: #cfe5fc;
+  color: var(--primary);
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  :root {
+    --section-space: 72px;
+  }
+
+  .site-container {
+    width: min(100% - 40px, 960px);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  :root {
+    --section-space: 56px;
+  }
+
+  html {
+    scroll-padding-top: 72px;
+  }
+
+  .site-container {
+    width: calc(100% - 32px);
+  }
+
+  .section-heading {
+    font-size: 28px;
+  }
+
+  .section-description {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
