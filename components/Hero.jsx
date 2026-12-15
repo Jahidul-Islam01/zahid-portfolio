@@ -151,7 +151,7 @@ export default function Hero() {
         <div className="relative mx-auto w-full max-w-[315px] pb-8 sm:max-w-[360px] xl:ml-auto xl:max-w-[380px]">
           <div className="relative aspect-[4/4.7] overflow-hidden rounded-[23px] border-[5px] border-white bg-white shadow-[0_15px_45px_-25px_rgba(20,43,73,0.3)]">
             <Image
-              src="/images/zahid.png"
+              src="/images/Jahid.png"
               alt="Jahidul Islam — Full Stack Developer and SEO Expert"
               fill
               priority

@@ -14,10 +14,10 @@ export default function Footer() {
           {/* Brand Logo */}
           <a
             href="#home"
-            aria-label="Zahid - Back to top"
+            aria-label="Jahid - Back to top"
             className="shrink-0 text-[24px] font-extrabold tracking-[-0.06em] text-[#142B49] transition-opacity hover:opacity-80"
           >
-            Zahid
+            Jahid
             <span className="text-[#008D99]">.</span>
           </a>
 
@@ -39,7 +39,7 @@ export default function Footer() {
 
           {/* Copyright */}
           <p className="text-[12px] leading-[1.6] text-[#8291A3]">
-            © {new Date().getFullYear()} Zahid.
+            © {new Date().getFullYear()} Jahid.
             <span className="hidden sm:inline">
               {" "}All rights reserved.
             </span>
