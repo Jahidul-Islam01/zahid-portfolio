@@ -1,4 +1,4 @@
-
+﻿
 import Image from "next/image";
 
 function Icon({ type }) {
@@ -88,7 +88,7 @@ export default function Hero() {
               className="inline-flex min-h-[46px] items-center gap-3 rounded-full bg-[#09162E] px-6 text-[14px] font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#142B49]"
             >
               View Projects
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">â†—</span>
             </a>
 
             <a
@@ -96,7 +96,7 @@ export default function Hero() {
               className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-[#DCE5ED] bg-white/70 px-5 text-[14px] font-semibold text-[#142B49] transition-colors hover:border-[#008D99] hover:bg-white"
             >
               <span className="text-[#008D99]" aria-hidden="true">
-                ✦
+                âœ¦
               </span>
               Hire Me
             </a>
@@ -151,8 +151,8 @@ export default function Hero() {
         <div className="relative mx-auto w-full max-w-[315px] pb-8 sm:max-w-[360px] xl:ml-auto xl:max-w-[380px]">
           <div className="relative aspect-[4/4.7] overflow-hidden rounded-[23px] border-[5px] border-white bg-white shadow-[0_15px_45px_-25px_rgba(20,43,73,0.3)]">
             <Image
-              src="/images/Jahid.png"
-              alt="Jahidul Islam — Full Stack Developer and SEO Expert"
+              src="/images/zahid.png"
+              alt="Jahidul Islam â€” Full Stack Developer and SEO Expert"
               fill
               priority
               sizes="(max-width: 640px) 315px, (max-width: 1280px) 360px, 380px"
