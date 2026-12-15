@@ -8,29 +8,56 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
 });
 
+const title = "Jahidul Islam | Full Stack Developer & SEO Expert";
+
+const description =
+  "Explore Jahidul Islam's portfolio, showcasing expertise in full-stack web development, SEO, content strategy, and digital solutions.";
+
+const siteUrl = "https://jahidul-islam01-portfolio.vercel.app";
+
 export const metadata = {
-  metadataBase: new URL("https://example.com"),
+  metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Zahid | SEO Specialist & Content Strategist",
-    template: "%s | Zahid",
+    default: title,
+    template: "%s | Jahidul Islam",
   },
 
-  description:
-    "Explore Zahid's professional portfolio featuring 3+ years of SEO experience, content writing, keyword research, Canva design, WordPress page editing, and 20+ completed projects.",
+  description,
 
   keywords: [
-    "Zahid SEO Specialist",
+    "Jahidul Islam",
+    "Jahidul Islam Portfolio",
+    "Full Stack Developer",
     "SEO Expert",
-    "SEO Portfolio",
-    "Content Writer",
-    "Keyword Research",
-    "On Page SEO",
+    "Web Development",
+    "Next.js Developer",
+    "React Developer",
     "Technical SEO",
+    "On-Page SEO",
+    "Keyword Research",
+    "SEO Content Writing",
     "Content Strategy",
-    "WordPress Page Editor",
-    "Canva Designer",
   ],
+
+  alternates: {
+    canonical: "/",
+  },
+
+  openGraph: {
+    title,
+    description,
+    url: siteUrl,
+    siteName: "Jahidul Islam Portfolio",
+    type: "website",
+    locale: "en_US",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+  },
 
   robots: {
     index: true,

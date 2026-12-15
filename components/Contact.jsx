@@ -10,14 +10,14 @@ const contactProfiles = [
   {
     label: "GitHub",
     prefix: "github.com/",
-    name: "zahid",
+    name: "jahid",
     url: "https://github.com/Jahidul-Islam01",
     icon: "github",
   },
   {
     label: "LinkedIn",
     prefix: "linkedin.com/in/",
-    name: "Zahid",
+    name: "jahid",
     url: "https://www.linkedin.com/in/zahidul-islam-2010a6382",
     icon: "linkedin",
   },

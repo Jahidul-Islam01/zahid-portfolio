@@ -175,7 +175,7 @@ export default function Navbar() {
           }
           className="shrink-0 text-[23px] font-extrabold tracking-[-1.2px] text-[#142B49]"
         >
-          Zahid
+          Jahid
           <span className="text-[#008D99]">.</span>
         </a>
 
